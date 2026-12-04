@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-sheba Navbar</title>
+    
+    <!-- استدعاء خط Poppins من Google Fonts ليتطابق مع التصميم -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- استدعاء أيقونات Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <!-- ربط ملف الـ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- start -->
+    <!-- بداية الـ Navbar -->
+    <nav class="navbar">
+        <!-- الشعار (Logo) -->
+        <div class="logo">
+            <span class="logo-black">E-</span><span class="logo-blue">sheba</span>
+        </div>
+
+        <!-- أيقونة المنيو للموبايل (تظهر فقط في الشاشات الصغيرة) -->
+        <!-- استخدمنا Checkbox عشان نعمل المنيو بدون جافاسكريبت -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">
+            <span class="material-icons">menu</span>
+        </label>
+
+        <!-- روابط التنقل (Nav Links) -->
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Application</a></li>
+            <li><a href="#">History</a></li>
+        </ul>
+
+        <!-- أزرار تسجيل الدخول وإنشاء الحساب -->
+        <div class="nav-buttons">
+            <button class="btn btn-login">Log in</button>
+            <button class="btn btn-signup">Sign up</button>
+        </div>
+    </nav>
+    <!-- نهاية الـ Navbar -->
+
+</body></
+html>
