@@ -14,6 +14,12 @@
     --primary-blue: #0d6efd; /* اللون الأزرق للأزرار والروابط */
     --text-dark: #1a1a1a; /* لون النص الغامق */
     --text-gray: #4a4a4a; /* لون النصوص العادية */
+    --primary-blue: #0d6efd;
+    --dark-blue: #0b5ed7;
+    --bg-light-blue: #e8f1ff;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --white: #ffffff;
 }
 
 /* =========================================
@@ -130,6 +136,309 @@
     }
     .btn {
         padding: 8px 20px;
+    }
+
+}/* ==========================================================================
+   2. HERO SECTION STRUCTURE (FLEXBOX)
+   ========================================================================== */
+.hero-section {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.hero-main-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+}
+
+/* ==========================================================================
+   3. LEFT CONTENT & TYPOGRAPHY
+   ========================================================================== */
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.highlight-text {
+    color: var(--primary-blue);
+    position: relative;
+    display: inline-block;
+}
+
+/* Curved underline effect for "Favourite Doctor" */
+.highlight-text::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--primary-blue);
+    border-radius: 4px;
+}
+
+.hero-description {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   4. SEARCH FORM (FLEXBOX)
+   ========================================================================== */
+.search-bar {
+    background-color: var(--white);
+    display: flex;
+    align-items: center;
+    padding: 8px 12px 8px 24px;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(13, 110, 253, 0.08);
+    max-width: 480px;
+}
+
+.search-input-group {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    position: relative;
+}
+
+.search-icon {
+    color: var(--text-muted);
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.search-select {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    font-weight: 500;
+    width: 100%;
+    cursor: pointer;
+    appearance: none; /* Hide default browser arrow */
+    -webkit-appearance: none;
+    padding-right: 20px;
+}
+
+.dropdown-arrow {
+    color: var(--text-muted);
+    font-size: 18px;
+    position: absolute;
+    right: 5px;
+    pointer-events: none;
+}
+
+.search-divider {
+    width: 1px;
+    height: 25px;
+    background-color: #e2e8f0;
+    margin: 0 15px;
+}
+
+.search-button {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex-shrink: 0;
+}
+
+.search-button:hover {
+    background-color: var(--dark-blue);
+}
+
+/* ==========================================================================
+   5. RIGHT IMAGE & BACKGROUND SHAPE
+   ========================================================================== */
+.hero-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+    height: 100%;
+}
+
+/* Half Circle Shape in Background */
+.hero-circle-bg {
+    position: absolute;
+    bottom: 0;
+    width: 480px;
+    height: 480px;
+    background-color: #9ec5fe;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.doctor-img {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+}
+
+/* ==========================================================================
+   6. BOTTOM STATISTICS BANNER
+   ========================================================================== */
+.stats-banner {
+    background-color: var(--primary-blue);
+    width: 100%;
+    padding: 25px 0;
+    z-index: 3;
+}
+
+.stats-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 50px;
+}
+
+.stat-item {
+    color: var(--white);
+}
+
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ==========================================================================
+   7. RESPONSIVE DESIGN (MEDIA QUERIES)
+   ========================================================================== */
+
+/* Tablet Screens (max-width: 992px) */
+@media (max-width: 992px) {
+    .hero-main-container {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    .hero-content {
+        margin-bottom: 40px;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .search-bar {
+        width: 100%;
+    }
+
+    .hero-circle-bg {
+        width: 380px;
+        height: 380px;
+    }
+
+    .stats-container {
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
+
+/* Mobile Screens (max-width: 576px) */
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 0.85rem;
+    }
+
+    /* Stack Search Inputs Vertically on Small Mobile Screens */
+    .search-bar {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .search-input-group {
+        width: 100%;
+    }
+
+    .search-divider {
+        width: 100%;
+        height: 1px;
+        margin: 0;
+    }
+
+    .search-button {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .hero-circle-bg {
+        width: 280px;
+        height: 280px;
+    }
+
+    /* Responsive Stats Banner */
+    .stats-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .stat-divider {
+        width: 60px;
+        height: 1px;
     }
 }
 

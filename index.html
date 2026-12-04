@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-sheba Navbar</title>
-    
-    <!-- استدعاء خط Poppins من Google Fonts ليتطابق مع التصميم -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- استدعاء أيقونات Google Material Icons -->
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    
-    <!-- ربط ملف الـ CSS -->
-    <link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find and search for your favourite doctor.">
+  <title>Find Your Favourite Doctor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <!-- start -->
@@ -45,6 +45,97 @@
         </div>
     </nav>
     <!-- نهاية الـ Navbar -->
+    <!-- Hero Section Start -->
+    <section class="hero-section">
+        
+        <!-- Main Content Area: Text, Search, and Image -->
+        <div class="hero-main-container">
+            
+            <!-- Left Side: Content & Search Form -->
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find & Search Your <br>
+                    <span class="highlight-text">Favourite Doctor</span>
+                </h1>
+                
+                <p class="hero-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br>
+                    Sem velit viverra amet faucibus.
+                </p>
 
-</body></
-html>
+                <!-- Doctor Search Bar -->
+                <form class="search-bar" action="#" method="GET">
+                    
+                    <!-- Doctor Name Field -->
+                    <div class="search-input-group">
+                        <span class="material-icons-outlined search-icon">person_outline</span>
+                        <select class="search-select">
+                            <option value="" disabled selected>Doctor's Name</option>
+                            <option value="john">Dr. John Doe</option>
+                            <option value="smith">Dr. Sarah Smith</option>
+                        </select>
+                        <span class="material-icons-outlined dropdown-arrow">expand_more</span>
+                    </div>
+
+                    <div class="search-divider"></div>
+
+                    <!-- Location Field -->
+                    <div class="search-input-group">
+                        <span class="material-icons-outlined search-icon">explore</span>
+                        <select class="search-select">
+                            <option value="" disabled selected>Location</option>
+                            <option value="cairo">Cairo</option>
+                            <option value="alex">Alexandria</option>
+                        </select>
+                        <span class="material-icons-outlined dropdown-arrow">expand_more</span>
+                    </div>
+
+                    <!-- Search Submit Button -->
+                    <button type="submit" class="search-button">
+                        <span class="material-icons-outlined">search</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right Side: Doctor Image with Background Shape -->
+            <div class="hero-image-wrapper">
+                <div class="hero-circle-bg"></div>
+                <!-- يمكنك تغيير مسار الصورة حسب مكانها في مشروعك -->
+                <img src="./unsplash_SakqLf78KVo.png" alt="Doctor Image" class="doctor-img">
+            </div>
+            
+        </div>
+
+        <!-- Bottom Banner: Statistics Footer -->
+        <div class="stats-banner">
+            <div class="stats-container">
+                
+                <!-- Stat Item 1 -->
+                <div class="stat-item">
+                    <h2 class="stat-number">24/7</h2>
+                    <p class="stat-label">Online Support</p>
+                </div>
+                
+                <div class="stat-divider"></div>
+
+                <!-- Stat Item 2 -->
+                <div class="stat-item">
+                    <h2 class="stat-number">100+</h2>
+                    <p class="stat-label">Doctors</p>
+                </div>
+
+                <div class="stat-divider"></div>
+
+                <!-- Stat Item 3 -->
+                <div class="stat-item">
+                    <h2 class="stat-number">1M+</h2>
+                    <p class="stat-label">Active Patients</p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- Hero Section End -->
+</body>
+</html>
